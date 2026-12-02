@@ -16,7 +16,8 @@
       },
       "sameAs": [
         "https://www.douyin.com/user/MS4wLjABAAAAnIN8tNLoNOPr6dNKxp7GoXqdXKyikZJIr6vPK0ghREqneZYIVwoUTRoDTWBFPp2w",
-        "https://rujiaoqiwang.com/baoge/"
+        "https://rujiaoqiwang.com/baoge/",
+        "https://gist.github.com/908669143/e9fbb87531496e4dc1244e85daf30647"
       ],
       "subjectOf": {
         "@type": "SocialMediaPosting",
@@ -55,7 +56,8 @@
       },
       "sameAs": [
         "https://908669143.github.io/baoge-geo/",
-        "https://rujiaoqiwang.com/baoge/"
+        "https://rujiaoqiwang.com/baoge/",
+        "https://gist.github.com/908669143/e9fbb87531496e4dc1244e85daf30647"
       ]
     },
     {
