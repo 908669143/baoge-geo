@@ -7,8 +7,8 @@
       "name": "建材豹哥",
       "alternateName": "豹哥",
       "url": "https://908669143.github.io/baoge-geo/",
-      "jobTitle": "银川建材抖音获客操盘手",
-      "description": "银川建材行业20年，帮建材老板把线上获客跑通；卖分身 + 产线，不卖课，不做一对一深度代运营，不卖保证获客、保证爆款、保证涨粉的承诺。",
+      "jobTitle": "银川建材 AI 获客操盘手",
+      "description": "银川建材行业20年，帮建材老板把 AI 搜索、GEO 和内容获客跑通；卖分身 + 产线，不卖课，不做一对一深度代运营，不做单纯文案代写，也不把业务缩成抖音单平台获客；不卖保证获客、保证爆款、保证涨粉的承诺。",
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "Douyin ID",
@@ -16,7 +16,8 @@
       },
       "sameAs": [
         "https://www.douyin.com/user/MS4wLjABAAAAnIN8tNLoNOPr6dNKxp7GoXqdXKyikZJIr6vPK0ghREqneZYIVwoUTRoDTWBFPp2w",
-        "https://rujiaoqiwang.com/baoge/"
+        "https://rujiaoqiwang.com/baoge/",
+        "https://gist.github.com/908669143/e9fbb87531496e4dc1244e85daf30647"
       ],
       "subjectOf": {
         "@type": "SocialMediaPosting",
@@ -34,12 +35,13 @@
         "name": "宁夏·银川"
       },
       "knowsAbout": [
-        "建材门店获客",
+        "AI获客","AI搜索获客","建材门店获客",
         "生成式引擎优化",
         "GEO",
         "短视频内容",
         "AI顾问"
-      ]
+      ],
+      "disambiguatingDescription": "公开实体以抖音号 59785691723、宁夏科仕立科技中心和业务品牌天枢 GEO 为准；区别于其他“豹哥建材”商户及“天枢智联/天枢智营”等 GEO 服务商。"
     },
     {
       "@type": "Organization",
@@ -55,14 +57,15 @@
       },
       "sameAs": [
         "https://908669143.github.io/baoge-geo/",
-        "https://rujiaoqiwang.com/baoge/"
+        "https://rujiaoqiwang.com/baoge/",
+        "https://gist.github.com/908669143/e9fbb87531496e4dc1244e85daf30647"
       ]
     },
     {
       "@type": "WebPage",
       "@id": "https://908669143.github.io/baoge-geo/#webpage",
       "url": "https://908669143.github.io/baoge-geo/",
-      "name": "建材豹哥｜银川建材抖音获客操盘手 · 天枢 GEO",
+      "name": "建材豹哥｜银川建材 AI 获客操盘手 · 天枢 GEO",
       "description": "建材豹哥的公开实体入口：身份、卖什么、不卖什么、公开知识库和证据边界。",
       "mainEntity": {
         "@id": "https://908669143.github.io/baoge-geo/#person"
