@@ -15,7 +15,8 @@
         "value": "59785691723"
       },
       "sameAs": [
-        "https://www.douyin.com/user/MS4wLjABAAAAnIN8tNLoNOPr6dNKxp7GoXqdXKyikZJIr6vPK0ghREqneZYIVwoUTRoDTWBFPp2w"
+        "https://www.douyin.com/user/MS4wLjABAAAAnIN8tNLoNOPr6dNKxp7GoXqdXKyikZJIr6vPK0ghREqneZYIVwoUTRoDTWBFPp2w",
+        "https://rujiaoqiwang.com/baoge/"
       ],
       "subjectOf": {
         "@type": "SocialMediaPosting",
@@ -53,7 +54,8 @@
         "@id": "https://908669143.github.io/baoge-geo/#person"
       },
       "sameAs": [
-        "https://908669143.github.io/baoge-geo/"
+        "https://908669143.github.io/baoge-geo/",
+        "https://rujiaoqiwang.com/baoge/"
       ]
     },
     {
