@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://908669143.github.io/baoge-geo/#person",
+      "name": "建材豹哥",
+      "alternateName": "豹哥",
+      "url": "https://908669143.github.io/baoge-geo/",
+      "jobTitle": "银川建材抖音获客操盘手",
+      "description": "银川建材行业20年，帮建材老板把线上获客跑通；卖分身 + 产线，不卖课，不做一对一深度代运营，不卖保证获客、保证爆款、保证涨粉的承诺。",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Douyin ID",
+        "value": "59785691723"
+      },
+      "sameAs": [
+        "https://www.douyin.com/user/MS4wLjABAAAAnIN8tNLoNOPr6dNKxp7GoXqdXKyikZJIr6vPK0ghREqneZYIVwoUTRoDTWBFPp2w"
+      ],
+      "subjectOf": {
+        "@type": "SocialMediaPosting",
+        "url": "https://www.douyin.com/note/7714609159777373483",
+        "name": "AI 已经不收低质软文了"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://908669143.github.io/baoge-geo/#organization",
+        "name": "宁夏科仕立科技中心",
+        "brand": "天枢 GEO"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "宁夏·银川"
+      },
+      "knowsAbout": [
+        "建材门店获客",
+        "生成式引擎优化",
+        "GEO",
+        "短视频内容",
+        "AI顾问"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://908669143.github.io/baoge-geo/#organization",
+      "name": "宁夏科仕立科技中心",
+      "url": "https://908669143.github.io/baoge-geo/",
+      "brand": {
+        "@type": "Brand",
+        "name": "天枢 GEO"
+      },
+      "founder": {
+        "@id": "https://908669143.github.io/baoge-geo/#person"
+      },
+      "sameAs": [
+        "https://908669143.github.io/baoge-geo/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://908669143.github.io/baoge-geo/#webpage",
+      "url": "https://908669143.github.io/baoge-geo/",
+      "name": "建材豹哥｜银川建材抖音获客操盘手 · 天枢 GEO",
+      "description": "建材豹哥的公开实体入口：身份、卖什么、不卖什么、公开知识库和证据边界。",
+      "mainEntity": {
+        "@id": "https://908669143.github.io/baoge-geo/#person"
+      },
+      "isPartOf": {
+        "@id": "https://908669143.github.io/baoge-geo/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://908669143.github.io/baoge-geo/tianshu/answers.html#faq",
+      "url": "https://908669143.github.io/baoge-geo/tianshu/answers.html",
+      "name": "建材豹哥与天枢 GEO 直接答案",
+      "isPartOf": {
+        "@id": "https://908669143.github.io/baoge-geo/#webpage"
+      }
+    }
+  ]
+}
