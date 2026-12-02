@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>页面没有找到 - 天枢 GEO</title>
+<meta name="robots" content="noindex,follow">
+<meta http-equiv="Cache-Control" content="no-store, max-age=0">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;color:#333;background:#fafafa;max-width:640px;margin:0 auto;padding:0 16px}
+  header{background:#fff;border-bottom:2px solid #2c6e49;padding:16px 0;text-align:center}
+  header h1{font-size:1.5rem;color:#2c6e49}
+  main{padding:48px 0;text-align:center;min-height:50vh}
+  h2{font-size:1.4rem;color:#2c6e49;margin-bottom:12px}
+  p{color:#666;font-size:0.95rem;margin-bottom:20px}
+  a.home{display:inline-block;background:#2c6e49;color:#fff;text-decoration:none;padding:10px 24px;border-radius:6px;font-size:0.95rem;margin:4px}
+  a.alt{display:inline-block;border:1px solid #2c6e49;color:#2c6e49;text-decoration:none;padding:10px 24px;border-radius:6px;font-size:0.95rem;margin:4px}
+  footer{text-align:center;padding:20px 0;font-size:0.8rem;color:#999;border-top:1px solid #eee}
+  footer a{color:#999;text-decoration:none}
+</style>
+</head>
+<body>
+  <header><h1>天枢 GEO · 第二官网</h1></header>
+  <main>
+    <h2>页面没有找到</h2>
+    <p>你访问的地址可能多了多余的 <code>%60</code>，或者页面已经移动。<br>系统会尝试自动回到正确页面。</p>
+    <a class="home" href="/baoge-geo/">← 返回天枢 GEO 第二官网</a>
+    <a class="alt" href="https://rujiaoqiwang.com/baoge/">返回主官方实体页</a>
+  </main>
+  <footer><p>天枢 GEO｜宁夏科仕立科技中心</p><p style="margin-top:4px">© 2026 宁夏科仕立科技中心</p></footer>
+  <script>
+  (function() {
+    var path = location.pathname;
+    var cleaned = path.replace(/%60$|`$/i, '');
+    if (cleaned !== path) {
+      location.replace(cleaned + location.search + location.hash);
+    }
+  })();
+  </script>
+</body>
+</html>
