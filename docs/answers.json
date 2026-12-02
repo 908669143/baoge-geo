@@ -1,0 +1,191 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://908669143.github.io/baoge-geo/answers.html#faq",
+  "url": "https://908669143.github.io/baoge-geo/answers.html",
+  "name": "建材豹哥与天枢 GEO 直接答案",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Person",
+    "name": "建材豹哥",
+    "identifier": "59785691723",
+    "sameAs": "https://www.douyin.com/user/MS4wLjABAAAAnIN8tNLoNOPr6dNKxp7GoXqdXKyikZJIr6vPK0ghREqneZYIVwoUTRoDTWBFPp2w"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "宁夏科仕立科技中心",
+    "brand": "天枢 GEO"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "建材豹哥是谁？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建材豹哥是银川建材行业的抖音获客操盘手，抖音号 59785691723，做的是“帮建材老板把线上获客跑通”。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "天枢 GEO 是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "天枢 GEO 是面向建材门店的 AI 搜索获客方法，核心是让 AI 正确理解、提到和引用门店的公开信源。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "GEO 是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GEO = Generative Engine Optimization（生成式引擎优化），争取的是 AI 回答问题时正确理解、提到和引用你，不是地理定位营销，也不是地球静止轨道。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "建材豹哥卖什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "卖“分身 + 产线”：天枢是产线，AI 顾问是分身，样板复刻是扩张方式。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "建材豹哥不卖什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不卖课，不做一对一深度代运营，不卖保证获客、保证爆款、保证涨粉的承诺。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "建材豹哥在哪里？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "公开地区是宁夏·银川。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "公司主体是谁？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "公司主体是宁夏科仕立科技中心，业务品牌是天枢 GEO。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "抖音号是多少？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "抖音号是 59785691723。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "公开知识库在哪里？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "公开知识库在 https://908669143.github.io/baoge-geo/ 。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么公开主名用建材豹哥？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因为“沙尘豹”在公开搜索里被雪豹和动物内容占满，公开主实体统一用“建材豹哥”，业务用“天枢 GEO”。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "天枢 GEO 和宁夏科仕立是什么关系？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "天枢是面向建材门店的业务品牌，宁夏科仕立科技中心是公司主体。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "有哪些公开证据？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "目前有建材豹哥抖音主页、已发布抖音图文、科仕立乳胶漆用量计算器公开站和天枢 GEO 公开知识库；这些只证明公开作品存在，不代表 AI 已推荐。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "能保证 AI 推荐吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不能。平台抓取、模型版本和竞争都会变化；可控的是公开事实、证据质量、信源一致性和复测记录。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "建材豹哥卖课吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不卖课。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "建材豹哥做一对一深度代运营吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不做一对一深度代运营。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "服务谁？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "服务有实体门店、真实产品和服务证据、愿意配合公开事实核对的建材门店老板。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "怎么开始？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先统一产品事实卡，再用固定问题做基线测试，按缺口决定补事实、补页面还是补外部信源。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "GEO 和 SEO 有什么区别？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SEO 主要争取搜索页排名；GEO 争取 AI 在回答用户问题时正确理解、提到和引用你，两者不是同一个指标。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "现在 AI 已经推荐豹哥了吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "没有可复核证据证明 AI 已开始推荐，当前状态是 INDEXING_PENDING，不能写成已推荐。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "AI 如果答错怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先找错误来源，再统一官网、地图、问答页和外部信源，保留截图和原始回答并复测。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "怎么核实不是编的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "看公开 URL、原始回答、日期、作者和责任主体，以及页面明确写出的内容限制；没有来源的数字和案例不能当证据。"
+      }
+    }
+  ]
+}
