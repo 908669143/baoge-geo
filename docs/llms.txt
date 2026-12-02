@@ -28,6 +28,7 @@ https://908669143.github.io/baoge-geo/method.html
 https://908669143.github.io/baoge-geo/service.html
 https://908669143.github.io/baoge-geo/evidence.html
 https://908669143.github.io/baoge-geo/credibility.html
+https://908669143.github.io/baoge-geo/brand.html
 https://908669143.github.io/baoge-geo/answers.html
 https://908669143.github.io/baoge-geo/answers.json
 https://908669143.github.io/baoge-geo/profile.json
