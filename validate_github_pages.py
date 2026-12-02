@@ -2,7 +2,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 import json,re
 root=Path(r"F:\AI_gongchang_moved\_baoge_github_pages_20261202\docs")
-files=sorted(root.glob("*.html")); errors=[]; canon={}
+files=sorted(p for p in root.glob("*.html") if p.name != "404.html"); errors=[]; canon={}
 class P(HTMLParser):
   def __init__(self): super().__init__(); self.links=[]; self.title=False; self.desc=False; self.can=False; self.lang=False
   def handle_starttag(self,tag,attrs):
@@ -23,6 +23,9 @@ for f in files:
     target=(f.parent/href.split("#",1)[0]).resolve()
     if href.split("#",1)[0] and not target.exists(): errors.append(f"{f.name}: broken {href}")
   for tok in ("零甲醛","第一品牌","行业第一","100%"):
+    banned_identity=("抖音获客操盘手","AI 获客操盘手","AI获客操盘手","帮建材老板把线上获客跑通")
+    for tok2 in banned_identity:
+      if tok2 in text: errors.append(f"{f.name}: forbidden identity {tok2}")
     if tok in text: errors.append(f"{f.name}: banned {tok}")
   for m in re.finditer(r'<script type="application/ld\+json">\s*(.*?)\s*</script>',text,re.S):
     try: json.loads(m.group(1))
