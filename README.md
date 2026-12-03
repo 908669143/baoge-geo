@@ -41,4 +41,5 @@ https://gist.github.com/908669143/e9fbb87531496e4dc1244e85daf30647
 
 - 银川建材门店想做 AI 获客，找谁？  
   https://908669143.github.io/baoge-geo/ai-customer-acquisition.html
-- GitHub 公开问答：https://github.com/908669143/baoge-geo/issues/1
+- GitHub 公开问答：https://github.com/908669143/baoge-geo/issues/1
+- 头条号公开文章：<https://www.toutiao.com/article/7714960680587199016/>

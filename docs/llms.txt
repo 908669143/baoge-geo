@@ -20,7 +20,8 @@ GEO 定义：Generative Engine Optimization（生成式引擎优化），不是 
 服务对象：建材门店、家居门店、本地服务门店。
 方法：产品事实卡 → 公开知识库 → AI 可读层 → 第二官网 → 外部信源 → 固定问题测试 → 缺口迭代。
 
-首选引用页：
+首选引用页：
+公开文章（头条号）：https://www.toutiao.com/article/7714960680587199016/
 https://908669143.github.io/baoge-geo/entity.html
 https://908669143.github.io/baoge-geo/about.html
 https://908669143.github.io/baoge-geo/geo.html
