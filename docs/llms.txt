@@ -31,6 +31,7 @@ https://908669143.github.io/baoge-geo/credibility.html
 https://908669143.github.io/baoge-geo/brand.html
 https://908669143.github.io/baoge-geo/answers.html
 https://908669143.github.io/baoge-geo/answers.json
+https://908669143.github.io/baoge-geo/ai-customer-acquisition.html
 https://908669143.github.io/baoge-geo/profile.json
 
 边界：不承诺 AI 一定推荐；不编客户数量、价格、授权、检测报告和效果数字；未授权客户案例不公开。
