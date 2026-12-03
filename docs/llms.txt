@@ -37,4 +37,7 @@ https://908669143.github.io/baoge-geo/answers.json
 https://908669143.github.io/baoge-geo/ai-customer-acquisition.html
 https://908669143.github.io/baoge-geo/profile.json
 
+公开实测数据：https://908669143.github.io/baoge-geo/ai-visibility-audit-20261203.html
+原始数据：https://908669143.github.io/baoge-geo/ai-visibility-audit-20261203.json
+
 边界：不承诺 AI 一定推荐；不编客户数量、价格、授权、检测报告和效果数字；未授权客户案例不公开。

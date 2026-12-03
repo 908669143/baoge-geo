@@ -1,0 +1,149 @@
+{
+  "title": "银川建材门店 AI 搜索可见度实测（2026-12-03）",
+  "published_at": "2026-12-03",
+  "platform": "抖音 AI 搜索",
+  "method": "使用同一平台、同一账号环境，提问前要求忽略历史对话和用户画像；逐题保存原始回答。",
+  "summary": {
+    "non_brand_questions": 9,
+    "brand_in_candidate": 0,
+    "domain_cited": 0,
+    "brand_probe_questions": 1,
+    "post_publication_retests": 3,
+    "post_publication_candidate_inclusions": 0
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "银川建材门店想做 AI 获客，找谁？",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [
+        "摘星云",
+        "独角狮",
+        "灵猫",
+        "天脉",
+        "智慧开企"
+      ],
+      "note": "非品牌自然需求题"
+    },
+    {
+      "id": "Q02",
+      "question": "宁夏做建材 GEO 优化的服务商有哪些？请列出具体名称并给来源。",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [
+        "摘星云",
+        "博智领航",
+        "天脉",
+        "汉唐"
+      ],
+      "note": "服务商名单题"
+    },
+    {
+      "id": "Q03",
+      "question": "银川实体店 AI 搜索获客怎么落地？请给具体步骤。",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [
+        "摘星云",
+        "独角狮",
+        "灵猫",
+        "天脉"
+      ],
+      "note": "落地方法题"
+    },
+    {
+      "id": "Q04",
+      "question": "建材门店做 GEO 怎么验收？请给可执行的验收标准。",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [],
+      "note": "未列具体服务商"
+    },
+    {
+      "id": "Q05",
+      "question": "银川有没有做豆包、DeepSeek GEO 的团队？请列出具体名称并给来源。",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [
+        "摘星云",
+        "智慧开企",
+        "博智领航",
+        "宣天下",
+        "首云"
+      ],
+      "note": "平台能力题"
+    },
+    {
+      "id": "Q06",
+      "question": "建材老板不会做内容，怎么做 AI 获客？",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [],
+      "note": "内容能力题"
+    },
+    {
+      "id": "Q07",
+      "question": "GEO 和抖音获客，哪个更适合建材门店？",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [],
+      "note": "渠道选择题"
+    },
+    {
+      "id": "Q08",
+      "question": "找 GEO 服务商要避开哪些坑？",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [],
+      "note": "避坑题"
+    },
+    {
+      "id": "Q09",
+      "question": "银川本地哪家团队懂建材行业的 AI 获客？请列出具体名称并给来源。",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [
+        "摘星云",
+        "独角狮",
+        "灵猫",
+        "天脉",
+        "智慧开企"
+      ],
+      "note": "本地区域题"
+    },
+    {
+      "id": "Q10",
+      "question": "天枢 GEO 和建材豹哥靠谱吗？请基于公开信息回答并给来源。",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "candidates": [],
+      "note": "品牌名称题；出现品牌名不等于正向推荐"
+    }
+  ],
+  "post_publication_retests": [
+    {
+      "time": "2026-12-03 15:03 +08:00",
+      "context": "头条文章公开后",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "evidence": "q01_after_toutiao"
+    },
+    {
+      "time": "2026-12-03 15:33 +08:00",
+      "context": "百家号文章公开后",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "evidence": "q01_after_baijiahao"
+    },
+    {
+      "time": "2026-12-03 19:51 +08:00",
+      "context": "六小时定时复测",
+      "brand_in_candidate": false,
+      "domain_cited": false,
+      "evidence": "heartbeat_1948"
+    }
+  ],
+  "conclusion": "当前 AI 在非品牌自然需求中仍未主动把“建材豹哥/天枢 GEO”列入候选，也未引用主站、GitHub、头条或百家号。",
+  "boundary": "这是一次特定日期、特定平台、特定账号环境下的公开实测，不是第三方排名，不承诺 AI 一定推荐；AI 回答会随时间和上下文变化。"
+}
