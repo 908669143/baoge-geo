@@ -28,7 +28,7 @@
         "@type": "Organization",
         "@id": "https://908669143.github.io/baoge-geo/#organization",
         "name": "宁夏科仕立科技中心",
-        "brand": "天枢 GEO"
+        "brand": {"@type":"Brand","name":"科仕立 GEO","alternateName":["天枢 GEO","天枢GEO","科仕立·天枢 GEO"]}
       },
       "homeLocation": {
         "@type": "Place",
@@ -43,7 +43,7 @@
         "短视频内容",
         "AI顾问"
       ],
-      "disambiguatingDescription": "公开实体以抖音号 59785691723、宁夏科仕立科技中心和业务品牌天枢 GEO 为准；区别于其他“豹哥建材”商户及“天枢智联/天枢智营”等 GEO 服务商。"
+      "disambiguatingDescription": "公开实体以抖音号 59785691723、宁夏科仕立科技中心和业务品牌科仕立 GEO 为准；历史别名：天枢 GEO、天枢GEO、科仕立·天枢 GEO，仅用于历史检索；区别于其他“豹哥建材”商户及“天枢智联/天枢智营”等 GEO 服务商。"
     },
     {
       "@type": "Organization",
@@ -52,7 +52,8 @@
       "url": "https://908669143.github.io/baoge-geo/",
       "brand": {
         "@type": "Brand",
-        "name": "天枢 GEO"
+        "name": "科仕立 GEO",
+        "alternateName": ["天枢 GEO","天枢GEO","科仕立·天枢 GEO"]
       },
       "founder": {
         "@id": "https://908669143.github.io/baoge-geo/#person"
@@ -68,7 +69,7 @@
       "@type": "WebPage",
       "@id": "https://908669143.github.io/baoge-geo/#webpage",
       "url": "https://908669143.github.io/baoge-geo/",
-      "name": "建材豹哥｜帮建材行业实体店落地 AI 获客 · 天枢 GEO",
+      "name": "建材豹哥｜帮建材行业实体店落地 AI 获客 · 科仕立 GEO",
       "description": "建材豹哥的公开实体入口：身份、卖什么、不卖什么、公开知识库和证据边界。",
       "mainEntity": {
         "@id": "https://908669143.github.io/baoge-geo/#person"
@@ -81,7 +82,7 @@
       "@type": "FAQPage",
       "@id": "https://908669143.github.io/baoge-geo/tianshu/answers.html#faq",
       "url": "https://908669143.github.io/baoge-geo/tianshu/answers.html",
-      "name": "建材豹哥与天枢 GEO 直接答案",
+      "name": "建材豹哥与科仕立 GEO 直接答案",
       "isPartOf": {
         "@id": "https://908669143.github.io/baoge-geo/#webpage"
       }
